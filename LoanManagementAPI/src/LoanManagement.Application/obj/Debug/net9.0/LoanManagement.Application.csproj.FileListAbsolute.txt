@@ -1,0 +1,15 @@
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\bin\Debug\net9.0\LoanManagement.Application.deps.json
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\bin\Debug\net9.0\LoanManagement.Application.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\bin\Debug\net9.0\LoanManagement.Application.pdb
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\bin\Debug\net9.0\LoanManagement.Domain.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\bin\Debug\net9.0\LoanManagement.Domain.pdb
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.csproj.AssemblyReference.cache
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.AssemblyInfoInputs.cache
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.AssemblyInfo.cs
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanMana.55037E02.Up2Date
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\refint\LoanManagement.Application.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\LoanManagement.Application.pdb
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Application\obj\Debug\net9.0\ref\LoanManagement.Application.dll

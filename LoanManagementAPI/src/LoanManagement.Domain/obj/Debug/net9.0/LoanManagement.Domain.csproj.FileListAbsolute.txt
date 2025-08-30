@@ -1,0 +1,11 @@
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\bin\Debug\net9.0\LoanManagement.Domain.deps.json
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\bin\Debug\net9.0\LoanManagement.Domain.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\bin\Debug\net9.0\LoanManagement.Domain.pdb
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\LoanManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\LoanManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\LoanManagement.Domain.AssemblyInfo.cs
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\LoanManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\LoanManagement.Domain.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\refint\LoanManagement.Domain.dll
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\LoanManagement.Domain.pdb
+C:\Users\maos9\OneDrive\Documentos\Makers\LoanManagementAPI\src\LoanManagement.Domain\obj\Debug\net9.0\ref\LoanManagement.Domain.dll

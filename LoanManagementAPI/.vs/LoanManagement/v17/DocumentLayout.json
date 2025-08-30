@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:src\\loanmanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.api\\controllers\\prestamoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:src\\loanmanagement.api\\controllers\\prestamoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.api\\controllers\\autenticacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:src\\loanmanagement.api\\controllers\\autenticacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:src\\loanmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.api\\loanmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:src\\loanmanagement.api\\loanmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\loanmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\loanmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\mappings\\prestamomapeoperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\mappings\\prestamomapeoperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.domain\\loanmanagement.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|solutionrelative:src\\loanmanagement.domain\\loanmanagement.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\services\\inyecciondependencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\services\\inyecciondependencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\ports\\ihashercontrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\ports\\ihashercontrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\services\\hashercontrasena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\services\\hashercontrasena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\usecases\\auth\\iniciarsesioncasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\usecases\\auth\\iniciarsesioncasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\services\\jwtservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\services\\jwtservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\usecases\\loans\\crearprestamocasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\usecases\\loans\\crearprestamocasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\repositories\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\repositories\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\repositories\\prestamorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\repositories\\prestamorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\usecases\\loans\\obtenerprestamosusuariocasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\usecases\\loans\\obtenerprestamosusuariocasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\usecases\\loans\\actualizarestadoprestamocasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\usecases\\loans\\actualizarestadoprestamocasodeuso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\ports\\iprestamorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\ports\\iprestamorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.domain\\entities\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|solutionrelative:src\\loanmanagement.domain\\entities\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\ports\\iusuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\ports\\iusuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\dtos\\prestamodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\dtos\\prestamodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\dtos\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\dtos\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\data\\contextoprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\data\\contextoprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|solutionrelative:src\\loanmanagement.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56A33C3A-C2E9-48EC-B402-9FCEAAE352C2}|src\\LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:src\\loanmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.infrastructure\\loanmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D748FF92-402E-41B7-A02D-95B326752E06}|src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:src\\loanmanagement.infrastructure\\loanmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.domain\\enums\\estadoprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|solutionrelative:src\\loanmanagement.domain\\enums\\estadoprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.domain\\enums\\rolusuaio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5F9A4B-1F27-4163-8DD7-0E3D96EA2569}|src\\LoanManagement.Domain\\LoanManagement.Domain.csproj|solutionrelative:src\\loanmanagement.domain\\enums\\rolusuaio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|c:\\users\\maos9\\onedrive\\documentos\\makers\\loanmanagementapi\\src\\loanmanagement.application\\ports\\ijwtservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139B6805-560D-4EE8-8779-418DC4E960D7}|src\\LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:src\\loanmanagement.application\\ports\\ijwtservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoanManagement.Domain",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\LoanManagement.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Domain\\LoanManagement.Domain.csproj",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\LoanManagement.Domain.csproj",
+              "RelativeToolTip": "src\\LoanManagement.Domain\\LoanManagement.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T15:31:28.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoanManagement.Application",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\LoanManagement.Application.csproj",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\LoanManagement.Application.csproj",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\LoanManagement.Application.csproj",
+              "RelativeToolTip": "src\\LoanManagement.Application\\LoanManagement.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T15:31:23.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\LoanManagement.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\LoanManagement.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T14:37:01.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoanManagement.API",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\LoanManagement.API.csproj",
+              "RelativeDocumentMoniker": "src\\LoanManagement.API\\LoanManagement.API.csproj",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\LoanManagement.API.csproj",
+              "RelativeToolTip": "src\\LoanManagement.API\\LoanManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T14:30:55.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoanManagement.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T14:27:26.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\LoanManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\appsettings.json",
+              "RelativeToolTip": "src\\LoanManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T14:24:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Class1.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:19:58.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\Program.cs",
+              "RelativeToolTip": "src\\LoanManagement.API\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAWwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:14:18.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrestamosController.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\Controllers\\PrestamosController.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.API\\Controllers\\PrestamosController.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\Controllers\\PrestamosController.cs",
+              "RelativeToolTip": "src\\LoanManagement.API\\Controllers\\PrestamosController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:12:33.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AutenticacionController.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\Controllers\\AutenticacionController.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.API\\Controllers\\AutenticacionController.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.API\\Controllers\\AutenticacionController.cs",
+              "RelativeToolTip": "src\\LoanManagement.API\\Controllers\\AutenticacionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:12:12.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InyeccionDependencias.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Services\\InyeccionDependencias.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\Services\\InyeccionDependencias.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Services\\InyeccionDependencias.cs",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\Services\\InyeccionDependencias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:11:31.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HasherContrasena.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Services\\HasherContrasena.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\Services\\HasherContrasena.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Services\\HasherContrasena.cs",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\Services\\HasherContrasena.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:10:55.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JwtServicio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Services\\JwtServicio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\Services\\JwtServicio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Services\\JwtServicio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\Services\\JwtServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:10:06.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuarioRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Repositories\\UsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\Repositories\\UsuarioRepositorio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Repositories\\UsuarioRepositorio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\Repositories\\UsuarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:09:38.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PrestamoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Repositories\\PrestamoRepositorio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\Repositories\\PrestamoRepositorio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Repositories\\PrestamoRepositorio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\Repositories\\PrestamoRepositorio.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:09:19.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ContextoPrestamos.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Data\\ContextoPrestamos.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Infrastructure\\Data\\ContextoPrestamos.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Infrastructure\\Data\\ContextoPrestamos.cs",
+              "RelativeToolTip": "src\\LoanManagement.Infrastructure\\Data\\ContextoPrestamos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:08:43.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrestamoMapeoPerfil.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Mappings\\PrestamoMapeoPerfil.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\Mappings\\PrestamoMapeoPerfil.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Mappings\\PrestamoMapeoPerfil.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\Mappings\\PrestamoMapeoPerfil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:07:06.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ActualizarEstadoPrestamoCasoDeUso.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Loans\\ActualizarEstadoPrestamoCasoDeUso.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\UseCases\\Loans\\ActualizarEstadoPrestamoCasoDeUso.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Loans\\ActualizarEstadoPrestamoCasoDeUso.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\UseCases\\Loans\\ActualizarEstadoPrestamoCasoDeUso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:06:19.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ObtenerPrestamosUsuarioCasoDeUso.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Loans\\ObtenerPrestamosUsuarioCasoDeUso.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\UseCases\\Loans\\ObtenerPrestamosUsuarioCasoDeUso.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Loans\\ObtenerPrestamosUsuarioCasoDeUso.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\UseCases\\Loans\\ObtenerPrestamosUsuarioCasoDeUso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:05:44.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CrearPrestamoCasoDeUso.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Loans\\CrearPrestamoCasoDeUso.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\UseCases\\Loans\\CrearPrestamoCasoDeUso.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Loans\\CrearPrestamoCasoDeUso.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\UseCases\\Loans\\CrearPrestamoCasoDeUso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:03:35.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IniciarSesionCasoDeUso.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Auth\\IniciarSesionCasoDeUso.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\UseCases\\Auth\\IniciarSesionCasoDeUso.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\UseCases\\Auth\\IniciarSesionCasoDeUso.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\UseCases\\Auth\\IniciarSesionCasoDeUso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:02:59.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IHasherContrase\u00F1a.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IHasherContrase\u00F1a.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\Ports\\IHasherContrase\u00F1a.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IHasherContrase\u00F1a.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\Ports\\IHasherContrase\u00F1a.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:02:11.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IJwtServicio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IJwtServicio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\Ports\\IJwtServicio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IJwtServicio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\Ports\\IJwtServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:01:39.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUsuarioRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IUsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\Ports\\IUsuarioRepositorio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IUsuarioRepositorio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\Ports\\IUsuarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:00:34.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\DTOs\\UsuarioDto.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\DTOs\\UsuarioDto.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\DTOs\\UsuarioDto.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\DTOs\\UsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:00:03.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RolUsuaio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Enums\\RolUsuaio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Domain\\Enums\\RolUsuaio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Enums\\RolUsuaio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Domain\\Enums\\RolUsuaio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:59:28.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EstadoPrestamo.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Enums\\EstadoPrestamo.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Domain\\Enums\\EstadoPrestamo.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Enums\\EstadoPrestamo.cs",
+              "RelativeToolTip": "src\\LoanManagement.Domain\\Enums\\EstadoPrestamo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:59:05.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPrestamoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IPrestamoRepositorio.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\Ports\\IPrestamoRepositorio.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\Ports\\IPrestamoRepositorio.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\Ports\\IPrestamoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:54:07.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PrestamoDto.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\DTOs\\PrestamoDto.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Application\\DTOs\\PrestamoDto.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Application\\DTOs\\PrestamoDto.cs",
+              "RelativeToolTip": "src\\LoanManagement.Application\\DTOs\\PrestamoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:53:04.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Domain\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Entities\\Usuario.cs",
+              "RelativeToolTip": "src\\LoanManagement.Domain\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:52:36.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Prestamo.cs",
+              "DocumentMoniker": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Entities\\Prestamo.cs",
+              "RelativeDocumentMoniker": "src\\LoanManagement.Domain\\Entities\\Prestamo.cs",
+              "ToolTip": "C:\\Users\\maos9\\OneDrive\\Documentos\\Makers\\LoanManagementAPI\\src\\LoanManagement.Domain\\Entities\\Prestamo.cs",
+              "RelativeToolTip": "src\\LoanManagement.Domain\\Entities\\Prestamo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:52:10.498Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
